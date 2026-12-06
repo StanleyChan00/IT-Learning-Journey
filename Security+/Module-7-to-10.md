@@ -123,7 +123,20 @@ This is tech that's used to "bait" attackers attempting to gain access into our 
 
 **Jailbreaking:** Removing the restrictions on an iPhone and gaining elevated access to the device
 
-**Race Condition:** A vulnerability that occurs when an two or more processes occur at the same time. For example, if someone has $100 in their bank account and 2 transactions happen at the exact same time to withdraw $80, both transactions will check the balance and believe there to be enough money. However, they execute at the same time and thus $160 gets withdrawn despite there only being $100 in the account 
+**Race Condition:** A vulnerability that occurs when an two or more processes occur at the same time or in an incorrect order. For example, if someone has $100 in their bank account and 2 transactions happen at the exact same time to withdraw $80, both transactions will check the balance and believe there to be enough money. However, they execute at the same time and thus $160 gets withdrawn despite only having $100 in the account. This example would be a **time-of-check to time-of-use(TOCTOU)** vulnerability. 
+
+#### Memory Injections Vulnerabilities:
+
+These are vulnerabilities in which temporary data is manipulated to change how a program behaves. The data being processed can be altered, the app could be caused to crash, and scripts could be executed.
+
+Here are a few ways in which memory injections can happen:
+
+* **DLL(Dynamic Link Library) Injection:** A DLL is just a file with different sets of codes that can be used. 
+* **Buffer Overflow:** Overflowing the limit of the amount of data a memory can use. This can crash the application, corrupt the data, or potentially execute unauthorized code depending on the system and exact method used
+* **Code Injection:** Injecting code into the application and causing it to execute
+
+
+
 
 # Module 9 - Evaluate Network Security Capabilities 
 
