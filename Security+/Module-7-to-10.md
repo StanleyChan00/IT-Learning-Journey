@@ -146,11 +146,21 @@ Here are some of the scanners used:
 * OpenVAS
 * Nexpose(Rapid 7)
 
+### Penetration Testing
+
+* Black Box Testing = Unknown Environment Testing. 
+* White Box Testing = Known Environment Testing. 
+* Grey Box Testing = Partially Known Environment
+
+There are also bug bounties and auditing. Bug Bounties are when the company gives a reward if you can find a bug or weakness in a system. 
+
 ## Below the Surface Web
 
 * **Deep Web:** Any part of the web that is not indexed by a search engine like bank account portals
 * **Dark Web:** Intentionally hidden parts of the web that requires specialized software or configurations to access. 
 * **Dark Net:** The underlying network infrastructure that traverses the dark web
+
+
 
 # Module 9 - Evaluate Network Security Capabilities 
 
