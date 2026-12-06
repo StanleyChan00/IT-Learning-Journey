@@ -135,8 +135,22 @@ Here are a few ways in which memory injections can happen:
 * **Buffer Overflow:** Overflowing the limit of the amount of data a memory can use. This can crash the application, corrupt the data, or potentially execute unauthorized code depending on the system and exact method used
 * **Code Injection:** Injecting code into the application and causing it to execute
 
+## Vulnerability Scanning
 
+This is done by software which scans a system looking to detect vulnerabilities like missing patches, outdated software, open ports, weak configurations, etc.
 
+Here are some of the scanners used:
+
+* Nessus
+* Qualys
+* OpenVAS
+* Nexpose(Rapid 7)
+
+## Below the Surface Web
+
+* **Deep Web:** Any part of the web that is not indexed by a search engine like bank account portals
+* **Dark Web:** Intentionally hidden parts of the web that requires specialized software or configurations to access. 
+* **Dark Net:** The underlying network infrastructure that traverses the dark web
 
 # Module 9 - Evaluate Network Security Capabilities 
 
