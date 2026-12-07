@@ -29,7 +29,7 @@ In doing so, my notes usually go beyond the original scope of the lessons or cou
 This is how the repository is currently structured. I will be updating this as I continue through my study and expand my documentation.
 
 ```
-Cybersecurity-Learning-Journey/
+IT-Learning-Journey/
 ├── Projects/
 │   └── Active-Directory-Lab/
 │       ├── 00-Plan-and-Structure.md
