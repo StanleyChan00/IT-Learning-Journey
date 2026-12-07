@@ -161,11 +161,17 @@ There are also bug bounties and auditing. Bug Bounties are when the company give
 * **Dark Net:** The underlying network infrastructure that traverses the dark web
 
 
-
 # Module 9 - Evaluate Network Security Capabilities 
 
+## Guidelines & Frameworks
 
+**Center for Internet Security:** Nonprofit organization that provides the standards for the best practices in the cybersecurity industry 
 
+**National Institute of Standards and Technology(NIST):** A non-regulatory agency within the US Department of Commerce that comparatively provides broad **frameworks** in managing risk as opposed to the specific technical details of CIS.
+
+**Security Technical Implementation Guides(STIG):** Developed by the US Defense Information Systems Agency(DISA) and also provides the best practices in the industry similar to CIS but are required government security configurations in specific environments
+
+**Vendor provided guidance:** Specific guidances and configurations recommended by the vendor.
 
 # Module 10 - Assess Endpoint Security Capabilities
 
