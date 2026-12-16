@@ -173,6 +173,14 @@ There are also bug bounties and auditing. Bug Bounties are when the company give
 
 **Vendor provided guidance:** Specific guidances and configurations recommended by the vendor.
 
+### Screen Subnets/Demilitarized Zone(DMZ)
+
+This is the public facing network segment that sits between the internal network and the internet. This is done to isolate our networks properly and segment publicly accessible servers from our internal networks.
+
+For example, a company may have a web server that they want the public to access. In this case, people outside the company needs to be able to access it.
+
+However we do not want it on the same network as the company's internal servers, file server, or databases. In that case, we separate it from our internal network which is protected by its own internal firewall. This web server sits in the DMZ as a segmented network facing the public with an external firewall that filters traffic to this DMZ network. 
+
 # Module 10 - Assess Endpoint Security Capabilities
 
 
