@@ -197,6 +197,9 @@ For example, an employee usually logs in and works betweeen 9am-5pm. However, th
 
 This would be an anomaly as it is unusual for that employee to be logging into his account at 3 in the morning. This could also be unusual login locations like a login from California when the user lives in Texas.
 
+**Web Filtering:** Controls access to websites based off an organization's policies. 
+
+For example, they may prevent access to social media sites(as a category or individually specify targeted sites) or they may block inappropriate sites. It may also be used to prevent phishing or malware-infected sites as a security precaution and more. 
 
 # Module 10 - Assess Endpoint Security Capabilities
 
