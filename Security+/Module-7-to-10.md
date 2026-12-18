@@ -181,6 +181,23 @@ For example, a company may have a web server that they want the public to access
 
 However we do not want it on the same network as the company's internal servers, file server, or databases. In that case, we separate it from our internal network which is protected by its own internal firewall. This web server sits in the DMZ as a segmented network facing the public with an external firewall that filters traffic to this DMZ network. 
 
+## IPS/IDS Methods
+
+### Signature-Based
+
+This type of detection/prevention looks for known attack signatures/patterns.
+
+For example, it may detect a brute force attack which would be the pattern of a high number of failed login attempts within a short time frame. It may detect specific known malware signatures, etc.
+
+### Anomaly-Based 
+
+This is different from signature-based in that it looks at the default of a system and gets alerted when something abnormal happens relative to that default, hence why it's an "anomaly."
+
+For example, an employee usually logs in and works betweeen 9am-5pm. However, there appears to be a login at 3am.
+
+This would be an anomaly as it is unusual for that employee to be logging into his account at 3 in the morning. This could also be unusual login locations like a login from California when the user lives in Texas.
+
+
 # Module 10 - Assess Endpoint Security Capabilities
 
 
