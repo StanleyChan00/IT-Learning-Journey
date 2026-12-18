@@ -37,9 +37,10 @@ IT-Learning-Journey/
 │       ├── 02-IT-Support-Tickets.md
 │       └── README.md
 ├── Security+/
-│   ├── Module-1-to-3.md
-│   ├── Module-4-to-6.md
-│   ├── Module-7-to-10.md
+│   ├── Module-01-to-03.md
+│   ├── Module-04-to-06.md
+│   ├── Module-07-to-10.md
+│   ├── Module-11-to-13.md
 │   └── README.md
 ├── TryHackMe/
 │   ├── Pre-Security/
