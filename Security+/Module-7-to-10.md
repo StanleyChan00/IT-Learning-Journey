@@ -203,6 +203,7 @@ For example, they may prevent access to social media sites(as a category or indi
 
 # Module 10 - Assess Endpoint Security Capabilities
 
+(Note-taking was not needed for this module)
 
 
 
