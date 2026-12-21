@@ -48,6 +48,16 @@ POP3(Post Office Protocol Version 3 - Port 110) is the protocol used to retrieve
 
 IMAP(Port 143) retrieves email by syncing the server and the device. IMAPS is the secure version at port 993. 
 
+## Data Loss Prevention(DLP)
+
+DLP is the detection of sensitive data being leaked as well as the action taken when that occurs.
+
+Conditions are met that detect sensitive data types being leaked and an action is taken to remediate that leak.
+
+For example, personal credit card data could be detected in an email. The action may be as simple as notifying the user or blocking the action. It depends on the administrative organization.
+
+This can be detected in just email or organization wide like in Microsoft 365. M365 has 300+ data types that can be detected
+
 
 # Module 12 - Alerting and Monitoring Concepts
 
