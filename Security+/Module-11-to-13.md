@@ -30,6 +30,18 @@ LDAPS would be immediate secure version at port 636 which starts with TLS.
 
 LDAP(Port 389) + STARTTLS connects to the normal LDAP port with cleartext but switches to TLS afterwards once the client and server agree to it, which encrypts the rest of the session.  
 
+### File Transfer Protocols
+
+FTP allows transfers of files between a client and a server. Port 21 are for commands(logins, directory traversals, etc) while port 20 is for the actual data. 
+
+SFTP is the secure alternative at Port 22. However, it's not FTP + encryption. Instead, it uses SSH. We can remember this by seeing the `S` at the **beginning** of `SSH` and match it to the `S` at the beginning of `SFTP`
+
+This is different than FTPS, which has the `S` at the **end**. FTPS is regular FTP but with TLS encryption, hence why it uses 2 ports as well(Port 990/989)
+
+SCP runs over SSH as well using port 22 to copy files from one machine onto another. 
+
+
+
 # Module 12 - Alerting and Monitoring Concepts
 
 
