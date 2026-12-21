@@ -40,6 +40,13 @@ This is different than FTPS, which has the `S` at the **end**. FTPS is regular F
 
 SCP runs over SSH as well using port 22 to copy files from one machine onto another. 
 
+### Email
+
+SMTP(Port 25) is the protocol which sends mail from server to server. 
+
+POP3(Post Office Protocol Version 3 - Port 110) is the protocol used to retrieve email from a server, usually downloading it to our device and deleting it off the server. POP3S is the secure version at port 995.
+
+IMAP(Port 143) retrieves email by syncing the server and the device. IMAPS is the secure version at port 993. 
 
 
 # Module 12 - Alerting and Monitoring Concepts
