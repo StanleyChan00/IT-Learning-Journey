@@ -100,5 +100,14 @@ It can include information like the individual associated with the action, dates
 
 This maintains evidence of the integrity of the handling. 
 
+### Forensic Imaging:
+
+This creates a copy of the data bit-by-bit preserving all the hidden data not usually seen in regular backups. Remnants of deleted data can be preserved here and more
+
+On top of this, it allows forensic analyst to examine the copy instead of the original, which allows for more freedom. 
+
+**Write Blocker:** This is a software or hardware mechanism that prevents any changes or alterations to data during the acquisition of the evidence which helps maintain integrity.
+
+Hashing and checksums are also used to verify the data was not altered. 
 
 # Module 13 - Analyze Indicators of Malicious Activity 
