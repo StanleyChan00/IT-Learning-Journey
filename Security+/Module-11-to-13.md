@@ -61,10 +61,44 @@ This can be detected in just email or organization wide like in Microsoft 365. M
 
 # Module 12 - Alerting and Monitoring Concepts
 
+## Incident Response Steps
 
+1) Preparation
+2) Detection
+3) Analysis
+4) Containment
+5) Eradication
+6) Recovery
+7) Lessons Learned
 
+## Digital Forensics Preservation 
 
+Evidence in this digital context needs to be kept tightly controlled as any alterations or evidence of alterations can have disastrous judicial effects. Any indications of alterations can have all the evidence be tossed out in the court of law, inadmissible as evidence. 
 
+**Volatile Data:** Data which goes away when power is gone like RAM
+**Non-Volatile Data:** The opposite of the above. This would be like Hard Disk storage.
+**Metadata:** Data describing other data like file creation date. 
+**Live vs Dead Acquisition:** Live is collecting evidence while the system is running while dead is collecting evidence after the system has been shut down. 
+
+### Order of Volatility(OOV):
+
+This is the order in which evidence should be collected, prioritizing the most volatile data first. An example of this would be:
+
+1) CPU registers and cache
+2) RAM
+3) Active network connections and processes
+4) Temporary file systems
+5) Hard drives and SSDs
+6) Remote logs and monitoring data
+7) Archived and backup media
+
+### Chain of Custody:
+
+A collection of records tracking the handling of evidence. It establishes a record of who collected, stored, accessed, transferred, analyzed, or otherwise handled the data. 
+
+It can include information like the individual associated with the action, dates and times, locations, descriptions of the evidence, and more 
+
+This maintains evidence of the integrity of the handling. 
 
 
 # Module 13 - Analyze Indicators of Malicious Activity 
