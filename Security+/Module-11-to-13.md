@@ -110,4 +110,23 @@ On top of this, it allows forensic analyst to examine the copy instead of the or
 
 Hashing and checksums are also used to verify the data was not altered. 
 
+## Security Information and Event Management(SIEM)
+
+SIEMs aggregate and analyze the logs from many sources and uses them to generate alerts of potential malicious activity,  which a human will then investigate to separate the false positives from the real ones. 
+
+These SIEMs can be software like Splunk or Elastic. They can also be a physical hardware device or a cloud service.
+
+### SIEM Log Collection Methods
+
+These are the 3 methods used by SIEMs to collect log data:
+
+1) **Agent-Based:**This has an agent being deployed on the direct endpoint machine that is being monitored. This agent will constantly be running in the background of that machine collecting and filtering data, which it then will forward to the SIEM for analysis. It also uses resources from the host machine to operate.
+2) **Listener/Collector:** Here, the device being monitored will send its logs to the "Listener/Collector" which will either be part of the SIEM itself or another intermediary which sends it to the SIEM. Network devices like firewalls or switches will often collect and send logs this way as agents can't be installed on them.
+3) **Sensor:** This has an external monitoring device that constantly watches traffic and generates its own logs which will be sent to the SIEM. This would be like an IPS/IDS.
+
+**Heartbeat/Availability Monitoring:** This is when the method being used to collect the logs sends regular messages to the SIEM to let it know that it is active and not down. This is like Uptime Monitoring for the collection method
+
+**NetFlow/IPFIX:** NetFlow is protocol made by CISCO which creates summaries of packets that include metadata like source/destination IPs, ports, protocols, etc.  IPFIX is the more modern, open-source version.
+
+
 # Module 13 - Analyze Indicators of Malicious Activity 
