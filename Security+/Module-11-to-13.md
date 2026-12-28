@@ -149,5 +149,30 @@ As the name implies, this is malware that appears to be a legitimate program.
 
 This appearance causes users to think it's safe to download. When they install the software, the malware then gets activated and infects the system.
 
-### Potentially Unwanted Programs/Applications(PUPs/PUAs)
+### Potentially Unwanted Programs/Applications(PUPs/PUAs) 
+
+These are programs or extensions that may have been installed alongside a legitimate application the user is downloading. They are not necessarily malicious and are usually just optional extensions or add-ons of a legitimate program.
+
+However, they may make unwanted alterations to other programs, display unwanted adds, add extra features that are also unwanted, or simply do nothing at all despite consuming the machine's resources. 
+
+This is also called Grayware, similar to Graymail. 
+
+## Tracking
+
+**Cookies:** Cookies were covered previously [here](../TryHackMe/Pre-Security/Module-3-Web.md#cookies)
+**Supercookies:** These are cookies but more "persistent". They are harder to delete, block, or detect than regular cookies. 
+**Beacons:** These are single pixel images that are invisible to us but are placed in emails, websites or otherwise as a method to collect metadata and other tracking information.
+
+### Adware
+Essentially PUPs/bloatware that result in unwanted advertisements, browser extensions, add ins, or browser settings alterations 
+
+### Spyware
+Software that secretly monitors and records your activity, collecting personal information, login credentials, browsing habits, and other valuable data.
+
+### Keyloggers
+This is software that secretly records everything you do using your keyboard. Thus, they can collect all the messages that you send, bank credentials and other login information, as well as any other sensitive data you type out. 
+
+
+
+
 
