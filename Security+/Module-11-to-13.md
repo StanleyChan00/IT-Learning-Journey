@@ -149,6 +149,44 @@ As the name implies, this is malware that appears to be a legitimate program.
 
 This appearance causes users to think it's safe to download. When they install the software, the malware then gets activated and infects the system.
 
+### Backdoor Malware
+Backdoors are alternative entry paths used by attackers to gain access into a system without using the main authentication entry path. 
+
+Backdoor malwares are malware that gives an attacker access to this "backdoor" so that can bypass the normal authenticated path into the system. 
+
+### Remote Access Trojan(RAT)
+RATs are malware that gives an attacker complete control over your system. Like a trojan they appear harmless but once activated and installed, the attacker now is able to remotely control your computer so long as you've got internet access and the device is online. 
+
+### Bots/Botnets
+Botnets are a collection of compromised machines(bots) infected with malware that an attacker controls. At this point, the attacker can use these mass number of devices to achieve any goal he desires.
+
+For example, he may use all these bots to flood a website and thus "DDOS" it. They could also use the combined processing power to crack passwords and more. 
+
+### Ransomware
+This type of attack gains access to your data or files. Once they do, they encrypt the data and lock you out from it, blocking your access to your own data. 
+
+At this point, they demand "ransom" or a payment from you in exchange for your data back. They may also threaten to leak the data they stole. 
+
+### Crypto-Malware
+This is also called Cryptojacking/cryptomining.
+
+This type of malware uses the resource on the victim's machine to mine crypto. 
+
+### Rootkit
+Rootkits are malware that's designed to hide malicious code or programs inside a machine.
+
+For example, a user may run a scan on the device asking the OS if there is anything malicious. The OS will scan the machine, detect malicious code, and then send this response to the user. 
+
+The rootkit, however, will intercept this message to the user. It will then remove any indications of suspicious activity and delivers this sanitized response back to the user.
+
+Therefore, in the user's eyes, the system is all good with no malicious activity detected despite the scan being positive for malware.
+
+### Logic Bombs
+A logic bomb is malware that stays asleep and does not trigger unless specific conditions are met.
+
+For example, an employee of a company may plant a logic bomb in a company's system. He will code the logic bomb to go off IF it detects the signals of the employee getting terminated(like the user account getting disabled).
+
+Once the employee gets fired and the conditions get met, the logic bomb will go off. 
 ### Potentially Unwanted Programs/Applications(PUPs/PUAs) 
 
 These are programs or extensions that may have been installed alongside a legitimate application the user is downloading. They are not necessarily malicious and are usually just optional extensions or add-ons of a legitimate program.
