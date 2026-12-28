@@ -198,7 +198,9 @@ This is also called Grayware, similar to Graymail.
 ## Tracking
 
 **Cookies:** Cookies were covered previously [here](../TryHackMe/Pre-Security/Module-3-Web.md#cookies)
-**Supercookies:** These are cookies but more "persistent". They are harder to delete, block, or detect than regular cookies. 
+
+**Supercookies:** These are cookies but more "persistent". They are harder to delete, block, or detect than regular cookies.
+
 **Beacons:** These are single pixel images that are invisible to us but are placed in emails, websites or otherwise as a method to collect metadata and other tracking information.
 
 ### Adware
