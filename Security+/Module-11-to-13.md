@@ -130,3 +130,24 @@ These are the 3 methods used by SIEMs to collect log data:
 
 
 # Module 13 - Analyze Indicators of Malicious Activity 
+
+## Types of Malware
+Malware is a broad term that encompasses multiple classifications. Here are some of the types of Malware:
+
+### Viruses
+This is an infected file that runs when the file or program is executed.
+
+Viruses need a host file and usually user interaction(For the program to be executed on the system)
+
+### Worms
+This is a self replicating malware. In this context, the worm can infect one computer and will automatically spread to other vulnerable devices on that network.
+
+Compared to viruses, it does not need a host file nor does it need user interaction to spread. In essence, the core distinguishing element of worms is that it spreads on its own. 
+
+### Trojans 
+As the name implies, this is malware that appears to be a legitimate program. 
+
+This appearance causes users to think it's safe to download. When they install the software, the malware then gets activated and infects the system.
+
+### Potentially Unwanted Programs/Applications(PUPs/PUAs)
+
